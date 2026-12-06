@@ -8,7 +8,7 @@ This project builds a full **Retrieval-Augmented Generation (RAG)** pipeline fro
 
 ## What it does
 
-You paste a YouTube video ID, and the app:
+You paste a YouTube link or video ID, and the app:
 1. Fetches the video's transcript
 2. Breaks it into searchable passages
 3. Lets you ask questions about it in natural language
@@ -50,6 +50,9 @@ You paste a YouTube video ID, and the app:
 - ⏱️ **Clickable timestamps** - jump straight to the moment in the video
 - 🎚️ **Adjustable chunk size** - experiment with how the transcript is split
 - 🗂️ **View stored chunks** - peek inside the vector database
+- 📺 **Interactive player** - timestamps jump the embedded video straight to the moment
+- 📚 **Video library** - switch between videos you've already loaded instantly
+- 📊 **Video Insights** - chunk stats, a heatmap of which parts of the video answers come from, and match scores for each question
 - 💾 **Transcript caching** - saved as JSONL after the first fetch, so videos aren't re-downloaded
 - 🧪 **Built-in experiments** - try your own questions and adjust retrieval settings
 
@@ -61,7 +64,7 @@ You paste a YouTube video ID, and the app:
 2. Get a free API key from [console.groq.com](https://console.groq.com)
 3. In Colab, click the **🔑 (key) icon** → add a secret named **`GROQ_API_KEY`** with your key as the value → enable **Notebook access**
 4. Run the cells from top to bottom
-5. In the app that appears, paste a YouTube video ID (a video with captions) and start asking questions
+5. In the app that appears, paste a YouTube link or video ID (a video with captions) and start asking questions
 
 > **Note:** the API key is never stored in the notebook - it's read securely from Colab Secrets via `userdata.get('GROQ_API_KEY')`.
 
